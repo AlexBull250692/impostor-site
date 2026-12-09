@@ -2,7 +2,7 @@
    Replaces Webflow's own form handling, which only works while the site is hosted on Webflow.
    The Sheet side is a small Google Apps Script web app (see Impostor_Enquiries_AppsScript.gs). */
 (() => {
-  const ENDPOINT = '';   // Google Apps Script web app URL (ends in /exec)
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzOh0l2MakMFUGWo3mBHuXP55aG8OnZxfKUQ8Gur_9OByiYAuwjHcRAq0Qf9NmqRk_0/exec';   // Google Apps Script web app URL (ends in /exec)
   const forms = [...document.querySelectorAll('form[data-name]')].filter(f => f.querySelector('input[type=submit]'));
   if (!forms.length) return;
   const opened = Date.now();
